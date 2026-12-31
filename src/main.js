@@ -663,8 +663,6 @@ function setupThemeToggle() {
     const action = isDark ? 'ljus' : 'mörkt';
     toggle.setAttribute('aria-label', `Aktivera ${action} läge`);
     toggle.title = `Aktivera ${action} läge`;
-    toggle.querySelector('.theme-toggle__label').textContent =
-      isDark ? 'Ljust läge' : 'Mörkt läge';
     toggle.querySelector('.theme-toggle__icon').textContent = isDark ? '☼' : '◐';
   }
 
