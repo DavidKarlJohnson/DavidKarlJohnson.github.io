@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Textilia AB",
+    "description": null,
+    "startDate": 2011,
+    "endDate": 2026,
+    "link": "https://textilia.se/",
+    "logo": null,
+    "languages": []
+  },
+  {
+    "name": "Basalt",
+    "description": null,
+    "startDate": 2026,
+    "endDate": null,
+    "link": "https://basalt.se/",
+    "logo": null,
+    "languages": ["Ansible", "Grunt", "Kubernetes", "OpenStack"]
+  }
+]
